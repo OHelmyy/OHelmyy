@@ -19,7 +19,13 @@ B.Sc. Computer Science (Software Engineering), Misr International University
 Compares BPMN process models with source code using AI summaries, embeddings, and cosine similarity. It reports matched tasks, missing functionality, and extra code, with alignment metrics to support developer evaluation and quality assurance. Includes GitHub integration and interactive BPMN visualization.<br>
 `Django REST Framework` `React` `TypeScript` `BPMN-js` `Sentence Embeddings`<br>
 [Repository](https://github.com/OHelmyy/COVADEV-project)
- 
+
+### MONO: E-commerce Storefront
+*Frontend portfolio project · 2026*<br>
+A mobile-first e-commerce storefront featuring curated fashion and accessories discovery, debounced search, category filtering, sorting, and URL-synced pagination. Includes a slide-out cart drawer, wishlist, LocalStorage persistence, and a validated demo checkout with local order history.<br>
+`React` `TypeScript` `Tailwind CSS` `Redux Toolkit` `RTK Query` `React Hook Form` `Zod`<br>
+[Repository](https://github.com/OHelmyy/Mono-Ecommerce-Store) · [Live Demo](https://mono-ecommerce-store.vercel.app/)
+
 ## Frontend Coursework
 Assignments from my current frontend studies.
 #### [Adasa: Photography Blog](https://github.com/OHelmyy/assignment-Adasa)
