@@ -24,16 +24,16 @@ Compares BPMN process models with source code using AI summaries, embeddings, an
 Assignments from my current frontend studies.
 #### [Adasa: Photography Blog](https://github.com/OHelmyy/assignment-Adasa)
 An Arabic, right-to-left blog with multi-page routing, search, category filtering through the URL, pagination, and grid or list views.<br>
-<sub>`React` `React Router` `Tailwind CSS` `Vite`</sub>
+`React` `React Router` `Tailwind CSS` `Vite`
  
 #### [NutriPlan: Nutrition and Recipe App](https://github.com/OHelmyy/Exam-NutriPlan)
 A single-page app for browsing recipes, looking up packaged foods, and logging daily nutrition, with a custom History API router and local storage.<br>
-<sub>`JavaScript (ES Modules)` `OOP` `REST APIs` `Tailwind CSS`</sub>
+`JavaScript (ES Modules)` `OOP` `REST APIs` `Tailwind CSS`
  
 #### [Cosmos: Space Dashboard](https://github.com/OHelmyy/assignment-Cosmos-Space-Dashboard)
 A dashboard showing NASA's astronomy picture of the day, upcoming launches, and planet data from public APIs, with fallback sources.<br>
-<sub>`JavaScript` `REST APIs` `HTML` `CSS`</sub>
- 
+`JavaScript` `REST APIs` `HTML` `CSS`
+
 ## Software Engineering Background
 University projects across web and mobile:
 - **Pawtopia** (2026): pet adoption and rescue app with role-based access and real-time chat. *Flutter, Firebase, Riverpod*
