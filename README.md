@@ -1,4 +1,11 @@
-##Omar Helmy, Software Engineer : Full Stack
+<h1 align="center">Omar Helmy</h1>
+<h3 align="center">Software Engineer: Full-Stack</h3>
+ 
+<p align="center">
+  <a href="https://www.linkedin.com/in/omar-helmy-b51b9b2b6">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="mailto:omar.helmy.re@gmail.com">Email</a> &nbsp;·&nbsp;
+  <a href="#featured-project">Projects</a>
+</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/omar-helmy-b51b9b2b6">LinkedIn</a> &nbsp;·&nbsp;
