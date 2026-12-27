@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="./assets/banner.svg" alt="Omar Helmy, Software Engineer: web and mobile development" width="100%">
-</p>
+##Omar Helmy, Software Engineer : Full Stack
 
 <p align="center">
   <a href="https://www.linkedin.com/in/omar-helmy-b51b9b2b6">LinkedIn</a> &nbsp;·&nbsp;
